@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Recipes | Dina Eldeeb</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="logo">Simple Recipes</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#recipes">Recipes</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HOME -->
+  <header id="home" class="hero">
+    <div class="hero-content">
+      <h1>Simple Recipes</h1>
+      <p>Delicious meals made simple.</p>
+      <a href="#recipes" class="btn">
+        Explore Recipes
+      </a>
+    </div>
+  </header>
+
+  <!-- FEATURED RECIPE -->
+  <section id="recipes" class="section">
+    <h2>Featured Recipe</h2>
+    <p class="intro">
+      Discover delicious homemade meals
+      prepared with simple ingredients.
+    </p>
+
+    <article class="featured">
+      <img
+        src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1200&q=85"
+        alt="Homemade pizza"
+      >
+
+      <div class="recipe-info">
+        <h3>Deep Dish Skillet Pizza</h3>
+        <p>
+          A delicious homemade pizza with
+          melted cheese, tomato sauce,
+          and a perfectly crispy crust.
+        </p>
+
+        <p><strong>Prep Time:</strong> 50 - 60 minutes</p>
+        <p><strong>Level:</strong> Medium</p>
+
+        <a href="#pizza-recipe" class="btn">
+          View Recipe
+        </a>
+      </div>
+    </article>
+
+    <h2>More Recipes</h2>
+
+    <div class="recipe-grid">
+
+      <article class="recipe-card">
+        <img
+          src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=85"
+          alt="Pasta dish"
+        >
+        <h3>Creamy Pasta</h3>
+        <p>Prep Time: 30 minutes</p>
+        <p>Level: Easy</p>
+      </article>
+
+      <article class="recipe-card">
+        <img
+          src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=85"
+          alt="Healthy salad bowl"
+        >
+        <h3>Healthy Salad</h3>
+        <p>Prep Time: 15 minutes</p>
+        <p>Level: Easy</p>
+      </article>
+
+      <article class="recipe-card">
+        <img
+          src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=85"
+          alt="Fresh pizza"
+        >
+        <h3>Homemade Pizza</h3>
+        <p>Prep Time: 45 minutes</p>
+        <p>Level: Medium</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- RECIPE DETAILS -->
+  <section id="pizza-recipe" class="section recipe-details">
+    <h2>Deep Dish Skillet Pizza Recipe</h2>
+
+    <h3>Ingredients</h3>
+    <ul>
+      <li>1 pizza dough</li>
+      <li>1 cup tomato sauce</li>
+      <li>2 cups mozzarella cheese</li>
+      <li>1 tablespoon olive oil</li>
+      <li>Your favorite pizza toppings</li>
+    </ul>
+
+    <h3>Instructions</h3>
+    <ol>
+      <li>Preheat the oven to 425°F.</li>
+      <li>Grease a deep skillet with olive oil.</li>
+      <li>Spread the pizza dough in the skillet.</li>
+      <li>Add tomato sauce, cheese and toppings.</li>
+      <li>Bake for 25 to 30 minutes until golden.</li>
+      <li>Allow to cool slightly before serving.</li>
+    </ol>
+  </section>
+
+  <!-- ABOUT SECTION: STUDENT ADDITION -->
+  <section id="about" class="section about">
+    <h2>About Us</h2>
+
+    <div class="about-content">
+      <h3>Welcome to Simple Recipes!</h3>
+
+      <p>
+        Simple Recipes is a website dedicated
+        to making home cooking easy, enjoyable,
+        and accessible to everyone.
+      </p>
+
+      <p>
+        Our goal is to share delicious recipes
+        using everyday ingredients and clear,
+        step-by-step instructions.
+      </p>
+
+      <p>
+        Whether you are a beginner or an
+        experienced home cook, we believe
+        that great meals do not have to be
+        complicated.
+      </p>
+
+      <h3>About the Creator</h3>
+      <p>
+        This website was developed by
+        Dina Eldeeb as part of an HTML
+        and CSS web development project
+        at Academy of Learning Career College.
+      </p>
+
+      <p>
+        The About section was independently
+        created to demonstrate HTML structure,
+        CSS styling, and website customization.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <h2>Contact Us</h2>
+    <p>
+      Want more information about our recipes?
+      Contact us below!
+    </p>
+
+    <form id="contact-form">
+      <div class="form-row">
+        <input type="text" placeholder="First Name" aria-label="First Name" required>
+        <input type="text" placeholder="Last Name" aria-label="Last Name" required>
+      </div>
+
+      <div class="form-row">
+        <input type="email" placeholder="Email" aria-label="Email" required>
+        <input type="tel" placeholder="Phone Number" aria-label="Phone Number">
+      </div>
+
+      <label class="subscribe">
+        <input type="checkbox">
+        Subscribe for weekly recipes!
+      </label>
+
+      <textarea
+        rows="6"
+        placeholder="Type message here..."
+        aria-label="Your message"
+        required
+      ></textarea>
+
+      <button type="submit" class="btn">
+        Submit
+      </button>
+      <p id="form-message" role="status"></p>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <p>Simple Recipes &copy; 2026</p>
+
+      <p>
+        Created by Dina Eldeeb<br>
+        Academy of Learning Career College
+      </p>
+
+      <p>
+        HTML and CSS<br>
+        Website Development Project
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("contact-form")
+      .addEventListener("submit", function(event) {
+        event.preventDefault();
+        document.getElementById("form-message").textContent =
+          "Thank you! This is a demonstration form; no message was sent.";
+        this.reset();
+      });
+  </script>
+
+</body>
+</html>
